@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - arena/37f15e4e-spawn-co1
   workflow_dispatch:
 
 permissions:
